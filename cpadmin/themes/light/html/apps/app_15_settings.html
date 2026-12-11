@@ -1,0 +1,767 @@
+<!-- BEGIN APP SETTINGS TYPE 9 --> 
+	<div class="row row-inline-block small-spacing">
+      <div class="col-xs-12">
+		<div class="box-content">
+            <div class="form-body">
+				<div class="mt-step-desc">
+					<h3 class="font-dark bold uppercase">Drag & Move</h3>
+						<div class="caption-desc">
+							Please <span class="text-danger">Drag & Move</span> user picture to set its position on app background image and <span class="text-danger">Stretch</span> user picture for width.
+						</div>
+				</div>
+			</div>
+		</div>
+			<div class="box-content" id="AddAppSettings">
+				<div class="image-area">
+						<div class="image-canvas m-t-20">
+							<div id="box_avance_edit">
+								<div class="box-text-edit">
+									<img class="img-fond" id="img-fond-prepare" src="{$currentAppBG}"/>
+									<div class="box_selects" id="box_user" style="width:{$uImgWidth}px; left:{$uImgLeft}px; top:{$uImgTop}px; height:{$uImgWidth}px;" data-type="{$currentAppType}">
+										<div class="User">User</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend" style="width:{$fImgWidth}px; left:{$fImgLeft}px; top:{$fImgTop}px; height:{$fImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend">Friend</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend2" style="width:{$f2ImgWidth}px; left:{$f2ImgLeft}px; top:{$f2ImgTop}px; height:{$f2ImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend2">Friend2</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend3" style="width:{$f3ImgWidth}px; left:{$f3ImgLeft}px; top:{$f3ImgTop}px; height:{$f3ImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend3">Friend3</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend4" style="width:{$f4ImgWidth}px; left:{$f4ImgLeft}px; top:{$f4ImgTop}px; height:{$f4ImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend4">Friend4</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend5" style="width:{$f5ImgWidth}px; left:{$f5ImgLeft}px; top:{$f5ImgTop}px; height:{$f5ImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend5">Friend5</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend6" style="width:{$f6ImgWidth}px; left:{$f6ImgLeft}px; top:{$f6ImgTop}px; height:{$f6ImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend6">Friend6</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box1" style="left:{$nameBoxLeft}px; top:{$nameBoxTop}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="User">U</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">UserName</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box2" style="left:{$nameBox2Left}px; top:{$nameBox2Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend">F1</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName1</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box3" style="left:{$nameBox3Left}px; top:{$nameBox3Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend2">F2</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName2</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box4" style="left:{$nameBox4Left}px; top:{$nameBox4Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend3">F3</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName3</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box5" style="left:{$nameBox5Left}px; top:{$nameBox5Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend4">F4</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName4</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box6" style="left:{$nameBox6Left}px; top:{$nameBox6Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend5">F5</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName5</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box7" style="left:{$nameBox7Left}px; top:{$nameBox7Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend6">F6</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName6</div>
+										<div class="box-resize"></div>
+									</div>
+									
+									<div class="txt_box" id="txt_box1" style="left:{$CBoxLeft}px;top:{$CBoxTop}px;{$contentbox1_show}" data-type="{$currentAppType}">
+										<div class="User">Text 1</div>
+										<div class="calc_txt" style="color:#{$CBoxColor};font-size:{$CBoxSize}">Text Here</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="txt_box" id="txt_box2" style="left:{$CBox2Left}px;top:{$CBox2Top}px;{$contentbox2_show}" data-type="{$currentAppType}">
+										<div class="Friend">Text 2</div>
+										<div class="calc_txt" style="color:#{$CBox2Color};font-size:{$CBox2Size}">Text Here</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="txt_box" id="txt_box3" style="left:{$CBox2Left}px;top:{$CBox2Top}px;{$contentbox3_show}" data-type="{$currentAppType}">
+										<div class="Friend">Text 3</div>
+										<div class="calc_txt" style="color:#{$CBox2Color};font-size:{$CBox2Size}">Text Here</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="txt_box" id="txt_box4" style="left:{$CBox2Left}px;top:{$CBox2Top}px;{$contentbox4_show}" data-type="{$currentAppType}">
+										<div class="Friend">Text 4</div>
+										<div class="calc_txt" style="color:#{$CBox2Color};font-size:{$CBox2Size}">Text Here</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="txt_box" id="txt_box5" style="left:{$CBox2Left}px;top:{$CBox2Top}px;{$contentbox5_show}" data-type="{$currentAppType}">
+										<div class="Friend">Text 5</div>
+										<div class="calc_txt" style="color:#{$CBox2Color};font-size:{$CBox2Size}">Text Here</div>
+										<div class="box-resize"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="form-horizontal">
+                        <div class="col-md-6 m-t-30">
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Add More</h4>
+							</div>
+							<div class="form-group m-t-20">
+                                <label class="control-label col-md-4">Select Text Box</label>
+                                <div class="col-md-7">
+									<select name="box_count2" id="box_count2" class="form-control">
+										<option value="0"{$box_count_0}>0</option>
+										<option value="1"{$box_count_1}>1</option>
+										<option value="2"{$box_count_2}>2</option>
+										<option value="3"{$box_count_3}>3</option>
+										<option value="4"{$box_count_4}>4</option>
+										<option value="5"{$box_count_5}>5</option>
+									</select>
+                                    <span class="help-block"> Select how many text box for app. </span>
+                                </div>
+                            </div>
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Name Settings</h4>
+							</div>
+							<div class="form-group">
+                                <label class="control-label col-md-4">Show Username</label>
+                                <div class="col-md-7">
+									<select name="show_name_box" id="show_name_box" data-type="{$currentAppType}" class="form-control">
+										<option value="0"{$show0}>No</option>
+										<option value="1"{$show1}>Yes</option>
+									</select>
+                                    <span class="help-block"> Select Yes to show username on app result image. </span>
+                                </div>
+                            </div>
+							<div id="name_box_settings"{$box_show1}>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Format</label>
+									<div class="col-md-7">
+										<select name="nameType" class="form-control" id="nameType">
+												<option value="0"{$ntype0}>Fullname</option>
+												<option value="1"{$ntype1}>Firstname</option>
+												<option value="2"{$ntype2}>Lastname</option>
+										</select>
+										<span class="help-block"> Select name format. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Family</label>
+									<div class="col-md-7">
+										<select name="namefontFamily" class="form-control" id="namefontFamily">
+											{$NBOXFonts}
+										</select>
+										<span class="help-block"> Select font size for name text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Size</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<input type="text" class="form-control" name="namefontSize" id="namefontSize" placeholder="16" value="{$nameBoxSize}"/>
+											<span class="input-group-addon">px</span>
+										</div>
+										<span class="help-block"> Select font size for username text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Color</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<span class="input-group-addon">#</span>
+											<input type="text" class="form-control jscolor" name="nameFontColor" id="nameFontColor" value="{$nameBoxColor}"/>
+										</div>
+										<span class="help-block"> Select font color for username text. </span>
+									</div>
+								</div>
+							</div>
+					    </div>
+                        <div class="col-md-6 m-t-30" id="box_content"{$show_content_box}>
+							<div class="panel-group accordion" id="accordion3">
+							<div class="content-box" id="box1"{$content1_show}>
+								<div class="panel panel-default">
+								<div class="panel-heading">
+									<h4 class="panel-title">
+										<a class="accordion-toggle accordion-toggle-styled collapsed collapsed" data-toggle="collapse" data-parent="#accordion3" href="#box_1"> Box 1 Settings </a>
+									</h4>
+								</div>
+								<div id="box_1" class="panel-collapse collapse">
+									<div class="panel-body">
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Content Type</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="boxContentType" class="form-control" id="boxContentType">
+														<option value="1"{$boxType_1}>Static Content</option>
+														<option value="2"{$boxType_2}>Random Content</option>
+														<option value="3"{$boxType_3}>App Title</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Gender Content</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="boxGContentType" class="form-control" id="boxGContentType">
+														<option value="1"{$boxGType_1}>Both</option>
+														<option value="2"{$boxGType_2}>By Gender</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Family</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="boxfontFamily" class="form-control" id="boxfontFamily">
+														{$CBOXFonts}
+													</select>
+												</div>
+												<span class="help-block"> Select font family</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Size</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<input type="text" class="form-control" name="boxfontSize" id="boxfontSize" placeholder="24" value="{$CBoxSize}"/>
+													<span class="input-group-addon">px</span>
+												</div>
+												<span class="help-block"> Select font size</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Color</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<span class="input-group-addon">#</span>
+													<input type="text" class="form-control jscolor" name="boxFontColor" id="boxFontColor" value="{$CBoxColor}"/>
+												</div>
+												<span class="help-block"> Select font color</span>
+											</div>
+										</div>
+										<div class="form-group m-t-20" id="txtbox1"{$box1content}>
+											<label class="control-label col-md-4">Content</label>
+											<div class="col-md-7">
+												<textarea class="form-control" name="app_content" id="app_content" placeholder="Text Here">{$appContent}</textarea>
+												<span class="helpBlock" id="helpblock"{$help_block}> Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox1"{$genderBox1}>
+											<label class="control-label col-md-4">Content For Male</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxMaleGenderBox" class="form-control" id="boxMaleGenderBox">{$boxMaleGenderBox}</textarea>
+												</div>
+												<span class="helpblock1" id="helpblock1"{$help_block}> Enter content for Male Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox2"{$genderBox2}>
+											<label class="control-label col-md-4">Content For Female</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxFemaleGenderBox" class="form-control" id="boxFemaleGenderBox">{$boxFemaleGenderBox}</textarea>
+												</div>
+												<span class="helpBlock" id="helpblock12"{$help_block12}> Enter content for Female Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div id="randTypeStats"{$randTypeStats} class="randTypeStats">
+											<div class="form-group" id="randomLimit">
+												<label class="control-label col-md-4">Random Limit</label>
+												<div class="col-md-7">
+													<input type="number" class="form-control" value="{$randLimit}" name="randomLimit" id="randomLimit"/>
+													<span class="help-block"> Enter the number for random ending value. </span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							</div>
+							<div class="content-box" id="box2"{$content2_show}>
+								<div class="panel panel-default">
+								<div class="panel-heading">
+									<h4 class="panel-title">
+										<a class="accordion-toggle accordion-toggle-styled collapsed" data-toggle="collapse" data-parent="#accordion3" href="#box_2"> Box 2 Settings </a>
+									</h4>
+								</div>
+								<div id="box_2" class="panel-collapse collapse">
+									<div class="panel-body">
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Content Type</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box2ContentType" class="form-control" id="box2ContentType">
+														<option value="1"{$box2Type_1}>Static Content</option>
+														<option value="2"{$box2Type_2}>Random Content</option>
+														<option value="3"{$box2Type_3}>App Title</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Gender Content</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box2GContentType" class="form-control" id="box2GContentType">
+														<option value="1"{$box2GType_1}>Both</option>
+														<option value="2"{$box2GType_2}>By Gender</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Family</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box2fontFamily" class="form-control" id="box2fontFamily">
+														{$CBOX2Fonts}
+													</select>
+												</div>
+												<span class="help-block"> Select font family</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Size</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<input type="text" class="form-control" name="box2fontSize" id="box2fontSize" placeholder="24" value="{$CBox2Size}"/>
+													<span class="input-group-addon">px</span>
+												</div>
+												<span class="help-block"> Select font size</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Color</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<span class="input-group-addon">#</span>
+													<input type="text" class="form-control jscolor" name="box2FontColor" id="box2FontColor" value="{$CBox2Color}"/>
+												</div>
+												<span class="help-block"> Select font color</span>
+											</div>
+										</div>
+										<div class="form-group m-t-20" id="txtbox2"{$box2content}>
+											<label class="control-label col-md-4">Content</label>
+											<div class="col-md-7">
+												<textarea class="form-control" name="app_content2" id="app_content2" placeholder="Text Here">{$appContent2}</textarea>
+												<span class="helpBlock" id="helpblock21"{$help_block}> Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox3"{$genderBox3}>
+											<label class="control-label col-md-4">Content For Male</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxMaleGenderBox2" class="form-control" id="boxMaleGenderBox2">{$boxMaleGenderBox2}</textarea>
+												</div><span class="helpBlock" id="helpblock2"{$help_block2}> Enter content for Male Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox4"{$genderBox4}>
+											<label class="control-label col-md-4">Content For Female</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxFemaleGenderBox2" class="form-control" id="boxFemaleGenderBox">{$boxFemaleGenderBox2}</textarea>
+												</div><span class="helpBlock" id="helpblock22"{$help_block22}> Enter content for Female Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div id="randTypeStats2" class="randTypeStats"{$randTypeStats2}>
+											<div class="form-group" id="randomLimit">
+												<label class="control-label col-md-4">Random Limit</label>
+												<div class="col-md-7">
+													<input type="number" class="form-control" value="{$randLimit2}" name="randomLimit2" id="randomLimit2"/>
+													<span class="help-block"> Enter the number for random ending value. </span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							</div>
+							<div class="content-box" id="box3"{$content3_show}>
+								<div class="panel panel-default">
+								<div class="panel-heading">
+									<h4 class="panel-title">
+										<a class="accordion-toggle accordion-toggle-styled collapsed" data-toggle="collapse" data-parent="#accordion3" href="#box_3"> Box 3 Settings </a>
+									</h4>
+								</div>
+								<div id="box_3" class="panel-collapse collapse">
+									<div class="panel-body">
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Content Type</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box3ContentType" class="form-control" id="box3ContentType">
+														<option value="1"{$box3Type_1}>Static Content</option>
+														<option value="2"{$box3Type_2}>Random Content</option>
+														<option value="3"{$box3Type_3}>App Title</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Gender Content</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box3GContentType" class="form-control" id="box3GContentType">
+														<option value="1"{$box3GType_1}>Both</option>
+														<option value="2"{$box3GType_2}>By Gender</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Family</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box3fontFamily" class="form-control" id="box3fontFamily">
+														{$CBOX3Fonts}
+													</select>
+												</div>
+												<span class="help-block"> Select font family</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Size</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<input type="text" class="form-control" name="box3fontSize" id="box3fontSize" placeholder="24" value="{$CBox3Size}"/>
+													<span class="input-group-addon">px</span>
+												</div>
+												<span class="help-block"> Select font size</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Color</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<span class="input-group-addon">#</span>
+													<input type="text" class="form-control jscolor" name="box3FontColor" id="box3FontColor" value="{$CBox3Color}"/>
+												</div>
+												<span class="help-block"> Select font color</span>
+											</div>
+										</div>
+										<div class="form-group m-t-20" id="txtbox3"{$box3content}>
+											<label class="control-label col-md-4">Content</label>
+											<div class="col-md-7">
+												<textarea class="form-control" name="app_content3" id="app_content3" placeholder="Text Here">{$appContent3}</textarea>
+												<span class="helpBlock" id="helpblock31"{$help_block}> Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox5"{$genderBox5}>
+											<label class="control-label col-md-4">Content For Male</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxMaleGenderBox3" class="form-control" id="boxMaleGenderBox3">{$boxMaleGenderBox3}</textarea>
+												</div><span class="helpBlock" id="helpblock3"{$help_block3}> Enter content for Male Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox6"{$genderBox6}>
+											<label class="control-label col-md-4">Content For Female</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxFemaleGenderBox3" class="form-control" id="boxFemaleGenderBox3">{$boxFemaleGenderBox3}</textarea>
+												</div>
+												<span class="helpBlock" id="helpblock32"{$help_block32}> Enter content for Female Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div id="randTypeStats3" class="randTypeStats"{$randTypeStats3}>
+											<div class="form-group" id="randomLimit">
+												<label class="control-label col-md-4">Random Limit</label>
+												<div class="col-md-7">
+													<input type="number" class="form-control" value="{$randLimit3}" name="randomLimit3" id="randomLimit3"/>
+													<span class="help-block"> Enter the number for random ending value. </span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							</div>
+							<div class="content-box" id="box4"{$content4_show}>
+								<div class="panel panel-default">
+								<div class="panel-heading">
+									<h4 class="panel-title">
+										<a class="accordion-toggle accordion-toggle-styled collapsed" data-toggle="collapse" data-parent="#accordion3" href="#box_4"> Box 4 Settings </a>
+									</h4>
+								</div>
+								<div id="box_4" class="panel-collapse collapse">
+									<div class="panel-body">
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Content Type</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box4ContentType" class="form-control" id="box4ContentType">
+														<option value="1"{$box4Type_1}>Static Content</option>
+														<option value="2"{$box4Type_2}>Random Content</option>
+														<option value="3"{$box4Type_3}>App Title</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Gender Content</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box4GContentType" class="form-control" id="box4GContentType">
+														<option value="1"{$box4GType_1}>Both</option>
+														<option value="2"{$box4GType_2}>By Gender</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Family</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box4fontFamily" class="form-control" id="box4fontFamily">
+														{$CBOX4Fonts}
+													</select>
+												</div>
+												<span class="help-block"> Select font family</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Size</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<input type="text" class="form-control" name="box4fontSize" id="box4fontSize" placeholder="24" value="{$CBox4Size}"/>
+													<span class="input-group-addon">px</span>
+												</div>
+												<span class="help-block"> Select font size</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Color</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<span class="input-group-addon">#</span>
+													<input type="text" class="form-control jscolor" name="box4FontColor" id="box4FontColor" value="{$CBox4Color}"/>
+												</div>
+												<span class="help-block"> Select font color</span>
+											</div>
+										</div>
+										<div class="form-group m-t-20" id="txtbox4"{$box4content}>
+											<label class="control-label col-md-4">Content</label>
+											<div class="col-md-7">
+												<textarea class="form-control" name="app_content4" id="app_content4" placeholder="Text Here">{$appContent4}</textarea>
+												<span class="helpBlock" id="helpblock41"{$help_block}> Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox7"{$genderBox7}>
+											<label class="control-label col-md-4">Content For Male</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxMaleGenderBox4" class="form-control" id="boxMaleGenderBox4">{$boxMaleGenderBox4}</textarea>
+												</div><span class="helpBlock" id="helpblock4"{$help_block4}> Enter content for Male Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox8"{$genderBox8}>
+											<label class="control-label col-md-4">Content For Female</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxFemaleGenderBox4" class="form-control" id="boxFemaleGenderBox4">{$boxFemaleGenderBox4}</textarea>
+												</div><span class="helpBlock" id="helpblock42"{$help_block42}> Enter content for Female Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div id="randTypeStats4" class="randTypeStats"{$randTypeStats4}>
+											<div class="form-group" id="randomLimit">
+												<label class="control-label col-md-4">Random Limit</label>
+												<div class="col-md-7">
+													<input type="number" class="form-control" value="{$randLimit4}" name="randomLimit4" id="randomLimit4"/>
+													<span class="help-block"> Enter the number for random ending value. </span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							</div>
+							<div class="content-box" id="box5"{$content5_show}>
+								<div class="panel panel-default">
+								<div class="panel-heading">
+									<h4 class="panel-title">
+										<a class="accordion-toggle accordion-toggle-styled collapsed" data-toggle="collapse" data-parent="#accordion3" href="#box_5"> Box 5 Settings </a>
+									</h4>
+								</div>
+								<div id="box_5" class="panel-collapse collapse">
+									<div class="panel-body">
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Content Type</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box5ContentType" class="form-control" id="box5ContentType">
+														<option value="1"{$box5Type_1}>Static Content</option>
+														<option value="2"{$box5Type_2}>Random Content</option>
+														<option value="3"{$box5Type_3}>App Title</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Gender Content</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box5GContentType" class="form-control" id="box5GContentType">
+														<option value="1"{$box5GType_1}>Both</option>
+														<option value="2"{$box5GType_2}>By Gender</option>
+													</select>
+												</div>
+												<span class="help-block"> Select type of content </span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Family</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<select name="box5fontFamily" class="form-control" id="box5fontFamily">
+														{$CBOX5Fonts}
+													</select>
+												</div>
+												<span class="help-block"> Select font family</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Size</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<input type="text" class="form-control" name="box5fontSize" id="box5fontSize" placeholder="24" value="{$CBox5Size}"/>
+													<span class="input-group-addon">px</span>
+												</div>
+												<span class="help-block"> Select font size</span>
+											</div>
+										</div>
+										<div class="form-group">
+											<label class="control-label col-md-4">Box Font Color</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<span class="input-group-addon">#</span>
+													<input type="text" class="form-control jscolor" name="box5FontColor" id="box5FontColor" value="{$CBox5Color}"/>
+												</div>
+												<span class="help-block"> Select font color</span>
+											</div>
+										</div>
+										<div class="form-group m-t-20" id="txtbox5"{$box5content}>
+											<label class="control-label col-md-4">Content</label>
+											<div class="col-md-7">
+												<textarea class="form-control" name="app_content5" id="app_content5" placeholder="Text Here">{$appContent5}</textarea>
+												<span class="helpBlock" id="helpblock51"{$help_block}> Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox9"{$genderBox9}>
+											<label class="control-label col-md-4">Content For Male</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxMaleGenderBox5" class="form-control" id="boxMaleGenderBox5">{$boxMaleGenderBox5}</textarea>
+												</div>
+												<span class="helpBlock" id="helpblock5"{$help_block5}> Enter content for Male Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div class="form-group" id="genderBox10"{$genderBox10}>
+											<label class="control-label col-md-4">Content For Female</label>
+											<div class="col-md-7">
+												<div class="input-group">
+													<textarea name="boxFemaleGenderBox5" class="form-control" id="boxFemaleGenderBox5">{$boxFemaleGenderBox5}</textarea>
+												</div>
+												<span class="helpBlock" id="helpblock52"{$help_block52}> Enter content for Female Gender, Use <pre class="mt-code">double pipe (||)</pre> end of each sentence</span>
+											</div>
+										</div>
+										<div id="randTypeStats5" class="randTypeStats"{$randTypeStats5}>
+											<div class="form-group" id="randomLimit">
+												<label class="control-label col-md-4">Random Limit</label>
+												<div class="col-md-7">
+													<input type="number" class="form-control" value="{$randLimit5}" name="randomLimit5" id="randomLimit5"/>
+													<span class="help-block"> Enter the number for random ending value. </span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							</div>
+							</div>
+					    </div>
+					</div>
+			<div id="result"></div>
+            <div class="form-actions">
+                 <div class="row">
+                     <div class="col-md-6">
+						<div class="row">
+							<div class="col-md-9">
+								<input type="hidden" name="app_id" id="app_id" value="{$currentAppID}">
+								<input type="hidden" name="app_type" id="app_type" value="{$currentAppType}">
+								<input type="hidden" id="u_pos_left" name="u_pos_left" />
+								<input type="hidden" id="u_pos_top" name="u_pos_top" />
+								<input type="hidden" id="u_img_width" name="u_img_width" />
+								<input type="hidden" id="f_pos_left" name="f_pos_left" />
+								<input type="hidden" id="f_pos_top" name="f_pos_top" />
+								<input type="hidden" id="f_img_width" name="f_img_width" />
+								<input type="hidden" id="f2_pos_left" name="f2_pos_left" />
+								<input type="hidden" id="f2_pos_top" name="f2_pos_top" />
+								<input type="hidden" id="f2_img_width" name="f2_img_width" />
+								<input type="hidden" id="f3_pos_left" name="f3_pos_left" />
+								<input type="hidden" id="f3_pos_top" name="f3_pos_top" />
+								<input type="hidden" id="f3_img_width" name="f3_img_width" />
+								<input type="hidden" id="f4_pos_left" name="f4_pos_left" />
+								<input type="hidden" id="f4_pos_top" name="f4_pos_top" />
+								<input type="hidden" id="f4_img_width" name="f4_img_width" />
+								<input type="hidden" id="f5_pos_left" name="f5_pos_left" />
+								<input type="hidden" id="f5_pos_top" name="f5_pos_top" />
+								<input type="hidden" id="f5_img_width" name="f5_img_width" />
+								<input type="hidden" id="f6_pos_left" name="f6_pos_left" />
+								<input type="hidden" id="f6_pos_top" name="f6_pos_top" />
+								<input type="hidden" id="f6_img_width" name="f6_img_width" />
+								<input type="hidden" id="nbox1_pos_top" name="nbox1_pos_top" />
+								<input type="hidden" id="nbox1_pos_left" name="nbox1_pos_left" />
+								<input type="hidden" id="nbox2_pos_top" name="nbox2_pos_top" />
+								<input type="hidden" id="nbox2_pos_left" name="nbox2_pos_left" />
+								<input type="hidden" id="nbox3_pos_top" name="nbox3_pos_top" />
+								<input type="hidden" id="nbox3_pos_left" name="nbox3_pos_left" />
+								<input type="hidden" id="nbox4_pos_top" name="nbox4_pos_top" />
+								<input type="hidden" id="nbox4_pos_left" name="nbox4_pos_left" />
+								<input type="hidden" id="nbox5_pos_top" name="nbox5_pos_top" />
+								<input type="hidden" id="nbox5_pos_left" name="nbox5_pos_left" />
+								<input type="hidden" id="nbox6_pos_top" name="nbox6_pos_top" />
+								<input type="hidden" id="nbox6_pos_left" name="nbox6_pos_left" />
+								<input type="hidden" id="nbox7_pos_top" name="nbox7_pos_top" />
+								<input type="hidden" id="nbox7_pos_left" name="nbox7_pos_left" />
+								<input type="hidden" id="cbox1_pos_left" name="cbox1_pos_left" />
+								<input type="hidden" id="cbox1_pos_top" name="cbox1_pos_top" />
+								<input type="hidden" id="cbox2_pos_left" name="cbox2_pos_left" />
+								<input type="hidden" id="cbox2_pos_top" name="cbox2_pos_top" />
+								<input type="hidden" id="cbox3_pos_left" name="cbox3_pos_left" />
+								<input type="hidden" id="cbox3_pos_top" name="cbox3_pos_top" />
+								<input type="hidden" id="cbox4_pos_left" name="cbox4_pos_left" />
+								<input type="hidden" id="cbox4_pos_top" name="cbox4_pos_top" />
+								<input type="hidden" id="cbox5_pos_left" name="cbox5_pos_left" />
+								<input type="hidden" id="cbox5_pos_top" name="cbox5_pos_top" />
+                                <button type="button" id="add_app_settings" name="add_app" class="btn btn-primary waves-effect waves-light">{$lng->save_settings}</button>
+                             </div>
+                         </div>
+                     </div>
+                    <div class="col-md-6"> </div>
+              </div>
+          </div>
+        </div>
+    </div>
+</div>
+	
+	 

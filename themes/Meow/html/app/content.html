@@ -1,0 +1,218 @@
+	{$ad1} 
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		 <div id="quiz-activity-container" class="col-xs-12 col-sm-12 col-md-12">
+			<div class="quiz-activity-section">
+				<h2 class="quiz-main-title">{$app_title}</h2>
+				<div id="result"></div>
+				<div class="quiz-form">
+					<br>
+					{$ad2}
+					<div class="quiz_img">
+						<img src="{$url}{$app_image}" alt="{$app_title}"/>
+					</div>
+					<div class="like-btn" style=" margin: 5px 0px 5px; height: 15px;">
+						<div class="fb-like head-like" style="margin: 0;height: 15px;" data-layout="button_count" data-action="like" data-href="{$fb_page_url}" data-show-faces="false" data-share="false"></div>
+					</div>
+					<div id="quizForm">
+						<div class="mainGame" id="mainQuiz">
+							<div id="quiz-contianer">
+								<div class="quiz-action">
+									<button type="button" data-appID="{$app_id}" data-url="{$appurl}" class="m-b-20 btnPlay btn" name="submit" id="btnSubmit"><span>{$lng->play}</span> <i class="fa fa-play" aria-hidden="true"></i></button>
+									<div class="quiz-caption">
+										{$app_caption}
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="quizAnalyse" style="display: none">
+                        <img src="{$url}/{$theme_url}/images/loader.gif" style="width: 90px;" class="main-loader"/>
+                        <br/>
+                        <br/>
+                        <p id="statusText"></p>
+                     </div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad3}
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		<div class="row quiz-share">
+			<div id="quiz-share-container" class="col-xs-12 col-sm-12 col-md-12">
+				<div class="quiz-container">
+					<div class="heading-box">
+						<div class="title">
+							<h2>{$lng->share}</h2>
+						</div>
+					</div>
+					<div class="share-box">
+						<ul class="share-icons unlist inline">
+							<li><a href="https://www.facebook.com/sharer/sharer.php?u={$appurl}" target="_blank" class="facebook-share share-icon"><i class="fa fa-facebook"></i> {$lng->share}</a></li>
+							<li><a href="https://twitter.com/home?status={$appurl}" target="_blank" class="twitter-share share-icon"><i class="fa fa-twitter"></i> {$lng->twitter}</a></li>
+							<li><a href="https://plus.google.com/share?url={$appurl}" target="_blank" class="gplus-share share-icon"><i class="fa fa-google-plus"></i> {$lng->share}</a></li>
+							<li><a href="https://pinterest.com/pin/create/button/?url={$appurl}&media={$app_image}&description={$app_caption}" target="_blank" class="pinterest-share share-icon"><i class="fa fa-pinterest-p"></i> {$lng->pin}</a></li>
+							<li><a href="mailto:?&subject=Invite you for Play a Fun Quiz&body={$app_title} {$appurl}" class="email-share share-icon"><i class="fa fa-envelope"></i> {$lng->email}</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad4}
+	{$app_comments}
+	{$fb_comments}
+	{$ad5}
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		<div class="row quiz-related">
+			<div id="quiz-related-container" class="col-xs-12 col-sm-12 col-md-12">
+				<div class="quiz-container">
+					<div class="heading-box">
+						<div class="title">
+							<h2>{$lng->play_next}</h2>
+						</div>
+					</div>
+					<div class="row-inner">
+						{$related_apps}
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad5}
+
+<script type="text/javascript">
+var site_Name = '{$site_title}';
+var app_Name = '{$app_title}';
+var app_ID = '{$app_id}';
+var app_Slug = '{$app_slug}';
+var lng_play = '{$lng->play}';
+var lng_analyzing = 'Analyzing Profile';
+var lng_get_info = 'Getting Profile Information';
+var lng_generate_result = 'Generating Result';
+var	friend_name = '';
+var	friend_id = '';
+var	friend2_name = '';
+var	friend2_id = '';
+var	friend3_name = '';
+var	friend3_id = '';
+var	friend4_name = '';
+var	friend4_id = '';
+var	friend5_name = '';
+var	friend5_id = '';
+var	friend6_name = '';
+var	friend6_id = '';
+var	friend7_name = '';
+var	friend7_id = '';
+var	friend8_name = '';
+var	friend8_id = '';
+var	friend9_name = '';
+var	friend9_id = ''; 
+var	friend10_name = '';
+var	friend10_id = '';
+var	user_name = '';
+var	user_id = '';
+var	user_gender = '';
+var	user_email = '';
+var	user_firstName = '';
+var	user_lastName = '';
+var	v1_friends = '';
+var	v1_info = '';
+$(".btnPlay").attr("disabled", true);
+function doQuiz(){
+	setTimeout(function(){setLoaderStatus('Getting Profile Information')},1500);
+	setTimeout(function(){setLoaderStatus('Generating Result')},2500);
+	setTimeout(function(){ createQuiz() },3500);
+}
+
+function login_done(){
+    FB.api('/me?fields=email,name,id,first_name,last_name,gender',function(res){ 
+     user_name = res.name;
+     user_id = res.id;
+	 user_firstName = res.first_name;
+	 user_lastName  = res.last_name;
+	 user_gender    = res.gender;
+	 user_email     = res.email;
+	});     
+	get_friends();
+}
+
+function done_friends(a,b) {
+	v1_friends = a;
+	v1_info = b;
+	top_frds = select_top_frirends(v1_friends, 20);
+	data1 = array_random(top_frds);
+	data2 = array_random(top_frds);
+	data3 = array_random(top_frds);
+	data4 = array_random(top_frds);
+	data5 = array_random(top_frds);
+	data6 = array_random(top_frds);
+	data7 = array_random(top_frds);
+	data8 = array_random(top_frds);
+	data9 = array_random(top_frds);
+	data10 = array_random(top_frds);
+	friend_id = data1;
+	friend_name = v1_info[data1];
+	friend2_id = data2;
+	friend2_name = v1_info[data2];
+	friend3_id = data3;
+	friend3_name = v1_info[data3];
+	friend4_id = data4;
+	friend4_name = v1_info[data4];
+	friend5_id = data5;
+	friend5_name = v1_info[data5];
+	friend6_id = data6;
+	friend6_name = v1_info[data6];
+	friend7_id = data7;
+	friend7_name = v1_info[data7];
+	friend8_id = data8;
+	friend8_name = v1_info[data8];
+	friend9_id = data9;
+	friend9_name = v1_info[data9];
+	friend10_id = data10;
+	friend10_name = v1_info[data10];
+}
+
+function createQuiz(){
+        var uid      = user_id;
+        var u_name   = user_name;
+        var u_fname  = user_firstName;
+        var u_lname  = user_lastName;	
+        var u_gender = user_gender;	
+        var u_email  = user_email;	
+		var fid      = friend_id;
+		var f_name   = friend_name;
+		var f2id     = friend2_id;
+		var f2_name  = friend2_name;
+		var f3id     = friend3_id;
+		var f3_name  = friend3_name;
+		var f4id     = friend4_id;
+		var f4_name  = friend4_name;
+		var f5id     = friend5_id;
+		var f5_name  = friend5_name;
+		var f6id     = friend6_id;
+		var f6_name  = friend6_name;
+		var f7id     = friend7_id;
+		var f7_name  = friend7_name;
+		var f8id     = friend8_id;
+		var f8_name  = friend8_name;
+		var f9id     = friend9_id;
+		var f9_name  = friend9_name;
+		var f10id    = friend10_id;
+		var f10_name = friend10_name;
+		$.ajax({
+		dataType: 'json',
+		type: "POST",
+		url: baseUrl+"/requests/app.php",
+		data: "appID="+app_ID+"&appSlug="+app_Slug+"&appName="+app_Name+"&siteName="+site_Name+"&userID="+uid+"&userName="+u_name+"&userGender="+u_gender+"&userEmail="+u_email+"&userFName="+u_fname+"&userLName="+u_lname+"&friendID="+fid+"&friendName="+f_name+"&friend2ID="+f2id+"&friend2Name="+f2_name+"&friend3ID="+f3id+"&friend3Name="+f3_name+"&friend4ID="+f4id+"&friend4Name="+f4_name+"&friend5ID="+f5id+"&friend5Name="+f5_name+"&friend6ID="+f6id+"&friend6Name="+f6_name+"&friend7ID="+f7id+"&friend7Name="+f7_name+"&friend8ID="+f8id+"&friend8Name="+f8_name+"&friend9ID="+f9id+"&friend9Name="+f9_name+"&friend10ID="+f10id+"&friend10Name="+f10_name, 
+		cache: false,
+		success: function(d) {
+			if(d.type !== 'error'){
+		     window.top.location = d.path;
+			}
+			else{
+			$('#result').html(d.text);
+			}
+			}
+		});
+}
+</script>

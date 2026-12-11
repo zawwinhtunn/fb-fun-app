@@ -1,0 +1,137 @@
+<!-- EDIT APP -->
+<div class="row row-inline-block small-spacing">
+	{$message} 
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <form action="#" class="form-horizontal" data-toggle="validator" method="POST" enctype="multipart/form-data">
+                <div class="form-body">
+                    <div class="row">
+                        <div class="col-md-6">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_title} 
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="name" id="appName" required class="form-control" value="{$currentTitle}">
+                                    <span class="help-block"> {$lng->sub_app_title} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_slug}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="slug" id="appSlug" required class="form-control" value="{$currentSlug}">
+                                    <span class="help-block"> {$lng->sub_app_slug} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_caption}
+									<span class="required"> * </span>
+								</label>
+                                    <textarea name="caption" required class="form-control">{$currentCaption}</textarea>
+                                    <span class="help-block"> {$lng->sub_app_caption} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->result_caption}
+								</label>
+                                    <textarea name="caption2" class="form-control">{$currentResultCaption}</textarea>
+                                    <span class="help-block"> {$lng->sub_app_result_caption} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_type}
+									<span class="required"> * </span>
+								</label>
+									<select name="app_type" required class="form-control">
+										<option value="1"{$currentType1}>{$lng->app_single_user}</option>
+										<option value="3"{$currentType3}>{$lng->app_single_user_calc}</option>
+										<option value="2"{$currentType2}>{$lng->app_user_friend}</option>
+										<option value="6"{$currentType6}>{$lng->app_user_friend2}</option>
+										<option value="7"{$currentType7}>{$lng->app_user_friend3}</option>
+										<option value="8"{$currentType8}>{$lng->app_user_friend4}</option>
+										<option value="9"{$currentType9}>{$lng->app_user_friend5}</option>
+										<option value="15"{$currentType15}>{$lng->app_user_friend6}</option>
+										<option value="16"{$currentType16}>{$lng->app_user_friend7}</option>
+										<option value="17"{$currentType17}>{$lng->app_user_friend8}</option>
+										<option value="18"{$currentType18}>{$lng->app_user_friend9}</option>
+										<option value="19"{$currentType19}>{$lng->app_user_friend10}</option>
+									    <option value="5"{$currentType5}>{$lng->app_user_friend_content}</option>
+										<option value="4"{$currentType4}>{$lng->app_user_friend_calc}</option>
+										<option value="10"{$currentType10}>{$lng->app_single_user_mimgs}</option>
+										<option value="13"{$currentType13}>{$lng->app_single_user_mimgs_bg}</option>
+									</select>
+                                    <span class="help-block"> {$lng->sub_app_type} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_desc}
+								</label>
+                                    <textarea name="seo_desc" class="form-control">{$currentSEODesc}</textarea>
+                                    <span class="help-block"> {$lng->sub_seo_desc} </span>
+                            </div> 
+							<div class="form-group">
+                                <label class="control-label">{$lng->app_status}</label>
+								<div class="radio success">
+									<input type="radio" name="status" value="1" id="publish" {$pstatus}>
+									<label for="publish">{$lng->app_publish}</label>
+								</div>
+								<div class="radio danger">
+									<input type="radio" name="status" value="0" id="draft" {$dstatus}>
+									<label for="draft">{$lng->app_draft}</label>
+								</div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-6">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_image}
+									<span class="required"> * </span>
+								</label>
+									<div class="image-preview"><a class="thumbnail" href="{$url}{$currentImgUrl}" target="_blank"><img src="{$url}{$currentImgUrl}"></a></div>
+									<input type="hidden" name="pimage_url" class="form-control" value="{$currentImgUrl}"/>
+                                    <input type="file" name="image_url">
+                                    <span class="help-block"> {$lng->sub_app_image} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_bg_img}
+									<span class="required"> * </span>
+								</label>
+									<div class="image-preview"><a class="thumbnail" href="{$url}{$currentBGUrl}" target="_blank"><img src="{$url}{$currentBGUrl}"></a></div>
+									<input type="hidden" name="pbgimage_url" class="form-control" value="{$currentBGUrl}"/>
+                                    <input type="file" name="bgimage_url">
+                                    <span class="help-block"> {$lng->sub_app_background} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_keywords}
+								</label>
+                                    <textarea name="seo_keys" class="form-control">{$currentSEOKeys}</textarea>
+                                    <span class="help-block"> {$lng->sub_seo_keywords} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->facebook_app}
+									<span class="required"> * </span>
+								</label>
+								<select name="fbappID" required class="form-control js__select2">
+							        {$fbapps}		
+								</select>
+                                <span class="help-block"> {$lng->sub_fb_app} </span>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <button type="submit" name="edit_app" class="btn btn-primary waves-effect waves-light">{$lng->save_changes}</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6"> </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    </div>
+	
+	 

@@ -1,0 +1,70 @@
+<!-- ADD ADMIN --> 
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <form action="#" class="form-horizontal" data-toggle="validator" method="POST" enctype="multipart/form-data">
+                <div class="form-body">
+                    <div class="row">
+                        <div class="col-md-6">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->name} 
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="name" required value="{$currentName}" class="form-control">
+                                    <span class="help-block"> {$lng->sub_admin_name} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->email} 
+									<span class="required"> * </span>
+								</label>
+                                    <input type="email" name="email" required value="{$currentEmail}" class="form-control">
+                                    <span class="help-block"> {$lng->sub_admin_email} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->username}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="username" required value="{$currentUsername}" class="form-control">
+                                    <span class="help-block"> {$lng->sub_admin_username} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->password}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="password" name="password" class="form-control">
+                                    <span class="help-block"> {$lng->sub_admin_password} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->role}
+									<span class="required"> * </span>
+								</label>
+									<select name="role" required class="form-control">
+										<option value="1"{$currentRole1}>{$lng->master_admin}</option>
+										<option value="2"{$currentRole2}>{$lng->editor}</option>
+									</select>
+                                    <span class="help-block"> {$lng->sub_admin_role} </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <div class="form-actions">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <button type="submit" name="edit_admin" class="btn btn-primary waves-effect waves-light">{$lng->edit_admin}</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6"> </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    </div>
+	
+	 

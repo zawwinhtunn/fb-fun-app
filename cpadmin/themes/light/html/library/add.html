@@ -1,0 +1,68 @@
+<!-- ADD LIBRARY APP --> 
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <form action="#" class="form-horizontal" data-toggle="validator" method="POST" enctype="multipart/form-data">
+                <div class="form-body">
+                    <div class="row">
+                        <div class="col-md-6">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->select_app}
+									<span class="required"> * </span>
+								</label>
+									<select name="lib_app" required class="form-control">
+										{$appsList}
+									</select>
+                                    <span class="help-block"> {$lng->sub_select_app} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->image_title}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="imageTitle" id="imageTitle" required class="form-control">
+                                    <span class="help-block"> {$lng->sub_image_title} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">Image For
+									<span class="required"> * </span>
+								</label>
+                                    <select name="lib_for" required class="form-control">
+										<option value="0">As Image</option>
+										<option value="1">As Background</option>
+									</select>
+                                    <span class="help-block"> Select image type </span>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-6">
+							<div class="padding-left-20 padding-right-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->app_image}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="file" name="image_url">
+                                    <span class="help-block"> {$lng->sub_lib_app_image} </span>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <button type="submit" name="add_lib" class="btn btn-primary waves-effect waves-light">{$lng->app_add}</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6"> </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+	
+	 

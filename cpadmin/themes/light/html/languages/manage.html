@@ -1,0 +1,41 @@
+<!-- BEGIN MANAGE LANGUAGES-->
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <div class="table-toolbar"> 
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="btn-group">
+                            <a href="{$add_language_url}" class="btn btn-icon btn-icon-right btn-violet waves-effect waves-light"> {$lng->add_new}
+								<i class="ico fa fa-plus"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="sub-caption text-danger padding-top-15 text-right">
+						{$lng->language_install}
+					</div>
+                    </div>
+                </div>
+            </div>
+		</div>
+		<div class="box-content">
+			<table class="table">
+				<thead>
+					<tr>
+						<th> {$lng->id} # </th>
+						<th> {$lng->name} </th>
+						<th> {$lng->added} </th>
+						<th> {$lng->status} </th>
+						<th> {$lng->actions} </th>
+					</tr>
+				</thead>
+				<tbody id="languages">
+					{$languages}
+					{$languages_more}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,22 @@
+<body class="login"> 
+	<div id="single-wrapper">
+	<form action="#" method="POST" class="frm-single">
+		<div class="inside">
+				<div class="title"><strong>{$logoname}</strong> Admin</div>
+			<!-- /.title -->
+			<div class="frm-title">{$lng->forget_password}</div>
+               {$message}
+			<!-- /.frm-title -->
+			<div class="frm-input"><input type="text" name="username" placeholder="{$lng->username}" autocomplete="off" class="frm-inp"><i class="fa fa-user frm-ico"></i></div>
+			<!-- /.frm-input -->
+			<div class="frm-input"><input type="email" name="email" placeholder="{$lng->email}" class="frm-inp"><i class="fa fa-envelope frm-ico"></i></div>
+			<!-- /.frm-input -->
+			<button type="submit" name="get" class="frm-submit">{$lng->send}<i class="fa fa-arrow-circle-right"></i></button>
+			<a href="{$login_url}" class="a-link"><i class="fa fa-sign-in"></i>Already have account? Login.</a>
+			<div class="frm-footer" style="text-align:center;">Copyright {$year} &copy; {$footer}</div>
+			<!-- /.footer -->
+		</div>
+		<!-- .inside -->
+	</form>
+	<!-- /.frm-single -->
+</div><!--/#single-wrapper -->

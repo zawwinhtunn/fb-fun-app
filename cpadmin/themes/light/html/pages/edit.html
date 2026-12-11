@@ -1,0 +1,55 @@
+<!-- EDIT PAGE -->
+<div class="row row-inline-block small-spacing">
+	{$message} 
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <form action="#" class="form-horizontal" data-toggle="validator" method="POST" enctype="multipart/form-data">
+                <div class="form-body">
+                    <div class="row">
+                        <div class="col-md-11">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->name} 
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="name" required value="{$currentName}" class="form-control">
+                                    <span class="help-block"> {$lng->sub_page_name} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->content}
+									<span class="required"> * </span>
+								</label>
+                                    <textarea name="content" rows="10" id="tinymce" required class="form-control">{$currentContent}</textarea>
+                                    <span class="help-block"> {$lng->sub_page_content} </span>
+                            </div>
+							<div class="form-group">
+                                <label class="control-label">{$lng->status}</label>
+								<div class="radio success">
+									<input type="radio" name="status" value="1" id="publish"{$pstatus}>
+									<label for="publish">{$lng->publish}</label>
+								</div>
+								<div class="radio danger">
+									<input type="radio" name="status" value="0" id="draft"{$dstatus}>
+									<label for="draft">{$lng->draft}</label>
+								</div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <button type="submit" name="edit_page" class="btn btn-primary waves-effect waves-light">{$lng->edit_page}</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6"> </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>	 
+</div>	 

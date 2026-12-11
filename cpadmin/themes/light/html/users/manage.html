@@ -1,0 +1,26 @@
+<!-- BEGIN MANAGE USERS-->
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+			<table class="table">
+				<thead>
+					<tr>
+						<th> {$lng->id} # </th>
+						<th> {$lng->name} </th>
+						<th> {$lng->fbid} </th>
+						<th> {$lng->gender} </th>
+						<th> {$lng->email} </th>
+						<th> {$lng->added} </th>
+						<th> {$lng->status} </th>
+						<th> {$lng->actions} </th>
+					</tr>
+				</thead>
+				<tbody id="users">
+					{$users}
+					{$users_more}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,34 @@
+<!-- BEGIN MANAGE BACKUPS-->
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+            <div class="table-toolbar"> 
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="btn-group">
+                            <a href="{$get_db_backup_url}" class="btn btn-icon btn-icon-right btn-success waves-effect waves-light"> {$lng->get_db_backup}
+								<i class="ico fa fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+			</div>
+		<div class="box-content">
+			<table class="table">
+				<thead>
+					<tr>
+						<th> {$lng->id} </th>
+						<th> {$lng->name} </th>
+						<th> {$lng->size} </th>
+						<th> {$lng->actions} </th>
+					</tr>
+				</thead>
+				<tbody>
+					{$backups}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</div>

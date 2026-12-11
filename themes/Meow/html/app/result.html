@@ -1,0 +1,134 @@
+<div class="quiz-header">
+	<h2>{$lng->just_play_for_fun}</h2> 
+</div>
+	{$ad1} 
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		 <div id="quiz-activity-container" class="col-xs-12 col-sm-12 col-md-12">
+			<div class="quiz-activity-section">
+				<h2 class="quiz-main-title">{$app_title}</h2>
+				<div id="result"></div>
+				<div class="quiz-form">
+					<div class="like-btn">
+						<div class="fb-like head-like" style="margin: 0;height: 25px;" data-layout="button_count" data-action="like" data-href="{$fb_page_url}" data-show-faces="false" data-share="false"></div>
+					</div>
+					<div id="quizForm">
+						<div class="mainGame" id="mainQuiz">
+							<div id="quiz-contianer">
+								<a class="share-fb share_in_fb_click" id="fbsharebtn">
+									<img src="{$url}/{$app_image}"/>
+								</a>
+								<div class="like-btn">
+									<div class="fb-like head-like" style="margin: 0;height: 25px;" data-layout="button_count" data-action="like" data-href="{$fb_page_url}" data-show-faces="false" data-share="false"></div>
+								</div>
+								<div id="action" class="quiz-action">
+									<a class="play-btn btn primary-btn"  href="{$app_url}"><i class="fa fa-refresh"></i> {$lng->play_again}</a>
+									<a class="fb-btn btn fb-share-btn" id="fbsharebtn"><i class="fa fa-facebook"></i> {$lng->share_on_facebook}</a>
+									<div class="quiz-caption">
+										{$app_caption}
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div id="action" style="display:none">
+						<a id="loginBtn" data-url="{$app_url}" class="fb-btn btn">
+							<i class="fa fa-facebook"></i> {$lng->login_with_facebook}
+						</a>
+						<div class="login-note">{$lng->facebook_login_required}</div>
+						<div id="quizloader" class="last"><div class="preloader"></div></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad3}
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		<div class="row quiz-share">
+			<div id="quiz-share-container" class="col-xs-12 col-sm-12 col-md-12">
+				<div class="quiz-container">
+					<div class="heading-box">
+						<div class="title">
+							<h2>{$lng->share}</h2>
+						</div>
+					</div>
+					<div class="share-box">
+						<ul class="share-icons unlist inline">
+							<li><a href="https://www.facebook.com/sharer/sharer.php?u={$result_url}" target="_blank" class="facebook-share share-icon"><i class="fa fa-facebook"></i> {$lng->share}</a></li>
+							<li><a href="https://twitter.com/home?status={$result_url}" target="_blank" class="twitter-share share-icon"><i class="fa fa-twitter"></i> {$lng->twitter}</a></li>
+							<li><a href="https://plus.google.com/share?url={$result_url}" target="_blank" class="gplus-share share-icon"><i class="fa fa-google-plus"></i> {$lng->share}</a></li>
+							<li><a href="https://pinterest.com/pin/create/button/?url={$result_url}&media={$app_image}&description={$app_caption}" target="_blank" class="pinterest-share share-icon"><i class="fa fa-pinterest-p"></i> {$lng->pin}</a></li>
+							<li><a href="mailto:?&subject=Invite you for Play a Fun Quiz&body={$app_title} {$result_url}" class="email-share share-icon"><i class="fa fa-envelope"></i> {$lng->email}</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad4}
+	{$app_comments}
+	{$fb_comments}
+	{$ad5}
+	<div class="col-xs-12 col-sm-12 col-md-12">
+		<div class="row quiz-related">
+			<div id="quiz-related-container" class="col-xs-12 col-sm-12 col-md-12">
+				<div class="quiz-container">
+					<div class="heading-box">
+						<div class="title">
+							<h2>{$lng->play_next}</h2>
+						</div>
+					</div>
+					<div class="row-inner">
+						{$related_apps}
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{$ad5}
+<div id="fb-root"></div>
+<script>
+var site_Name = '{$site_title}';
+var app_Name = '{$app_title}';
+var app_ID = '{$app_id}';
+var app_Slug = '{$app_slug}';
+var result_id = '{$result_id}';
+
+window.wallpost_link = "{$result_url}?ref=facebook";
+	
+	 $(document).on('click', '#fbsharebtn', function() {  
+      FB.ui({
+        method: 'share',
+        href: window.wallpost_link,
+      },function(response){
+		if (response.error_message) {
+            console.log('was not shared');
+			share = 0;
+			
+        } else {
+            console.log('shared - post id is ' + response.post_id);
+			share = 1;
+        }
+		
+		$.ajax({
+		dataType: 'json',
+		type: "POST",
+		url: baseUrl+"/requests/share.php",
+		data: "appID="+app_ID+"&appSlug="+app_Slug+"&appName="+app_Name+"&siteName="+site_Name+"&resultID="+result_id+"&resultShare="+share, 
+		cache: false,
+		success: function(d) {
+			if(d.type !== 'error'){
+			console.log('shared - result id is ' + result_id);
+			}
+			else{
+			console.log('was not shared');
+			}
+			}
+		});
+      });
+    });
+  
+	
+   $(window).load(function(){
+      setTimeout(function(){ $('#quizloader').fadeOut() }, 2000);
+   });
+</script>

@@ -1,0 +1,70 @@
+PHPFunApps Version 3.0
+
+What's New in 3.0?
+1. You can add upto 10 friends
+
+2. You can use username and friends in app description, app caption and for app result. For names use below keywords:
+a. User Keywords 
+{$username}
+{$user_firstname}
+{$user_lastname}
+
+b. Friend 1  Keywords 
+{$friendname}
+{$friend_firstname}
+{$friend_lastname}
+
+c. Friend 2  Keywords 
+{$friend2name}
+{$friend2_firstname}
+{$friend2_lastname}
+
+d. Friend 3  Keywords 
+{$friend3name}
+{$friend3_firstname}
+{$friend3_lastname}
+
+e. Friend 4  Keywords 
+{$friend4name}
+{$friend4_firstname}
+{$friend4_lastname}
+
+f. Friend 5  Keywords 
+{$friend5name}
+{$friend5_firstname}
+{$friend5_lastname}
+
+g. Friend 6  Keywords 
+{$friend6name}
+{$friend6_firstname}
+{$friend6_lastname}
+
+h. Friend 7  Keywords 
+{$friend7name}
+{$friend7_firstname}
+{$friend7_lastname}
+
+i. Friend 8  Keywords 
+{$friend8name}
+{$friend8_firstname}
+{$friend8_lastname}
+
+j. Friend 9  Keywords 
+{$friend9name}
+{$friend9_firstname}
+{$friend9_lastname}
+
+k. Friend 10 Keywords 
+{$friend10name}
+{$friend10_firstname}
+{$friend10_lastname}
+
+3. You can use Multiple Background Images for each App Type.
+
+4. You can use User email and Gender in App Result.
+
+5. Select Content By User Gender.
+
+6. Add Multiple Facebook Applications.
+
+7. Select different Facebook Application for each app.

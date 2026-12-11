@@ -1,0 +1,33 @@
+<body class="login"> 
+	
+	<div id="single-wrapper">
+	<form action="#" method="POST" class="frm-single">
+		<div class="inside">
+			<div class="title"><strong>{$logoname}</strong> Admin</div>
+			<!-- /.title -->
+			<div class="frm-title">Login</div>
+               {$message}
+			<!-- /.frm-title -->
+			<div class="frm-input"><input type="text" name="username" placeholder="{$lng->username}" autocomplete="off" class="frm-inp"><i class="fa fa-user frm-ico"></i></div>
+			<!-- /.frm-input -->
+			<div class="frm-input"><input type="password" name="password" placeholder="{$lng->password}" autocomplete="off" class="frm-inp"><i class="fa fa-lock frm-ico"></i></div>
+			<!-- /.frm-input -->
+			<div class="clearfix margin-bottom-20">
+				<div class="pull-left">
+					<div class="checkbox primary"><input type="checkbox" id="rememberme"><label for="rememberme">Remember me</label></div>
+				</div>
+				<!-- /.pull-left -->
+				<div class="pull-right"><a href="{$forget_url}" class="a-link"><i class="fa fa-unlock-alt"></i>{$lng->forget_password}?</a></div>
+				<!-- /.pull-right -->
+			</div>
+			<!-- /.clearfix -->
+			<button type="submit" name="login" class="frm-submit">{$lng->login}<i class="fa fa-arrow-circle-right"></i></button>
+			<!-- /.row -->
+			
+			<div class="frm-footer" style="text-align:center;">Copyright {$year} &copy; {$footer}</div>
+			<!-- /.footer -->
+		</div>
+		<!-- .inside -->
+	</form>
+	<!-- /.frm-single -->
+</div><!--/#single-wrapper -->

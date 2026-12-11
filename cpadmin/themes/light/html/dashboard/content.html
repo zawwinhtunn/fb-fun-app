@@ -1,0 +1,105 @@
+<div class="row">	
+	<div class="col-md-12 col-sm-12">		
+		{$messages}	
+	</div>
+</div>
+		<div class="row small-spacing">
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-success text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-user-plus"></i>
+						<p class="text text-white">{$lng->today_users}</p>
+						<h2 class="counter" id="today_users">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-info text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-gamepad"></i>
+						<p class="text text-white">{$lng->today_players}</p>
+						<h2 class="counter" id="today_players">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-warning text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-cube"></i>
+						<p class="text text-white">{$lng->active_apps}</p>
+						<h2 class="counter" id="active_apps">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-danger text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-globe"></i>
+						<p class="text text-white">{$lng->total_views}</p>
+						<h2 class="counter" id="total_views">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+		</div>
+		<div class="row small-spacing">
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-info text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-user"></i>
+						<p class="text text-white">{$lng->total_users}</p>
+						<h2 class="counter" id="total_users">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-success text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-users"></i>
+						<p class="text text-white">{$lng->total_players}</p>
+						<h2 class="counter" id="total_players">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-danger text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-puzzle-piece"></i>
+						<p class="text text-white">{$lng->total_apps}</p>
+						<h2 class="counter" id="total_apps">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<div class="col-lg-3 col-md-6 col-xs-12">
+				<div class="box-content bg-warning text-white">
+					<div class="statistics-box with-icon">
+						<i class="ico small fa fa-share"></i>
+						<p class="text text-white">{$lng->shares}</p>
+						<h2 class="counter" id="total_shares">0</h2>
+					</div>
+				</div>
+				<!-- /.box-content -->
+			</div>
+		</div>
+		<div class="clearfix"></div>
+		<div class="row small-spacing">
+			<div class="col-lg-6 col-xs-12">
+				<div class="box-content">
+					<h4 class="box-title">{$lng->activity} {$lng->feeds}</h4>
+					<!-- /.box-title -->
+					<div class="activity-list">
+						{$activity_feed}
+					</div>
+					<!-- /.activity-list -->
+					<a href="{$players_url}" class="activity-link">{$lng->view_all_activity} <i class="fa fa-angle-down"></i></a>
+				</div>
+				<!-- /.box-content -->
+			</div>
+			<!-- /.col-xs-12 -->
+		</div>

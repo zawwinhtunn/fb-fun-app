@@ -1,0 +1,39 @@
+<!-- BEGIN ADD PLUGIN-->
+<div class="row row-inline-block small-spacing">
+	{$message} 
+	<div class="col-xs-12">
+		<div class="box-content">
+			<div class="row">
+				<div class="col-md-12">
+					<div style="padding-top:20px;padding-bottom:20px;" class="text-center">
+							<i class="fa fa-cloud-upload" style="color:#676767;font-size:10em"></i>
+							<h2>{$lng->add_new_plugin}</h2><br>
+							<form method="POST" action="" enctype="multipart/form-data">
+								 <div class="form-group">
+									<div class="fileupload fileupload-new" data-provides="fileupload">
+										<span class="btn btn dark btn-file">
+											<span class="fileupload-new"><i class="fa fa-paperclip"></i> {$lng->select_file}</span>
+                                            <span class="fileupload-exists"><i class="fa fa-undo"></i> {$lng->change_file}</span>
+                                            <input type="file" name="zipfile" id="zipfile" class="default">
+                                         </span>
+                                         <span class="fileupload-preview" style="margin-left:5px;"></span>
+                                         <a href="#" class="close fileupload-exists" data-dismiss="fileupload" style="float: none; margin-left:5px;"></a>
+									</div>
+                                 </div>
+                                 <div class="form-group">
+									<button type="submit" name="btnUpload" class="btn btn-primary waves-effect waves-light">{$lng->install_plugin}</button>
+                                 </div>
+								 <span class="inline-help">
+									{$lng->search_zip}
+								 </span>
+								 <div class="clearfix"></div>
+								 <span class="inline-help text-danger">
+									{$lng->backup_notice}
+								 </span>
+							</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

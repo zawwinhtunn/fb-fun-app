@@ -1,0 +1,22 @@
+<div class=" quizitem quiz-id-{$app_id} col-xs-12 col-sm-6 col-md-3 quiz-container {$app_class}">
+	<div class="quiz-wrapper">
+		<div class="quiz-thumb lazyload">
+			<a href="{$app_url}">
+				<img class="quiz-picture" alt="{$app_name}" src="{$app_thumb}">
+			</a>
+		</div>
+		<a class="quiz-link" href="{$app_url}" title="{$app_name} {$lng->play_now}">
+			<div class="quiz-question">
+				<h2 class="quiz-title">
+					{$app_name}
+				</h2>
+				<i class="fa fa-long-arrow-right play-button button" aria-hidden="true"></i>
+			</div>
+			<div class="quiz-description">
+				<div class="quiz-caption">
+					<p>{$app_caption}</p>
+				</div>
+			</div>
+		</a>
+	</div>
+</div>

@@ -1,0 +1,184 @@
+RewriteEngine on
+
+RewriteRule ^login/m/([^\/]+)/(\/|)$  index.php?tab1=login&m=$1 [L]
+
+RewriteRule ^login/m/([^\/]+)(\/|)$  index.php?tab1=login&m=$1 [L]
+
+RewriteRule ^recover/m/([^\/]+)/(\/|)$  index.php?tab1=reset&m=$1 [L]
+
+RewriteRule ^recover/m/([^\/]+)(\/|)$  index.php?tab1=reset&m=$1 [L]
+
+RewriteRule ^([^\/]+)/([^\/]+)/m/([^\/]+)(\/|)$  index.php?tab1=$1&tab3=$2&m=$3 [L]
+
+RewriteRule ^([^\/]+)/([^\/]+)/m/([^\/]+)/(\/|)$  index.php?tab1=$1&tab3=$2&m=$3 [L]
+
+RewriteRule ^([^\/]+)/m-([^\/]+)/(\/|)$  index.php?tab1=$1&m=$2 [L]
+
+RewriteRule ^([^\/]+)/m-([^\/]+)(\/|)$  index.php?tab1=$1&m=$2 [L]
+
+RewriteRule ^plugins/([^\/]+)(\/|)$  index.php?tab1=plugins&tab2=$1 [L]
+
+RewriteRule ^plugins/([^\/]+)/(\/|)$  index.php?tab1=plugins&tab2=$1 [L]
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=plugins&plugin=$1&mode=$2 [L]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=plugins&status=$1&plugin=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=plugins&status=$1&plugin=$2 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=plugins&plugin=$1&status=$2&t=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=plugins&plugin=$1&status=$2&t=$3 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/(\/|)$  index.php?tab1=plugins&plugin=$1 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)(\/|)$  index.php?tab1=plugins&plugin=$1 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^installer/([^\/]+)/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=installer&type=$1&tab2=$2&f=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^installer/([^\/]+)/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=installer&type=$1&tab2=$2&f=$3 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=plugins&plugin=$1&mode=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugins/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=plugins&plugin=$1&mode=$2 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugin/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=plugin&plugin=$1&mode=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^plugin/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=plugin&plugin=$1&mode=$2 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=$1&mode=$2&id=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=$1&mode=$2&id=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/m/([^\/]+)/(\/|)$  index.php?tab1=$1&id=$2&m=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/m/([^\/]+)(\/|)$  index.php?tab1=$1&id=$2&m=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=$1&status=$2&id=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/delete-([^\/]+)(\/|)$  index.php?tab1=$1&delete=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/delete-([^\/]+)/(\/|)$  index.php?tab1=$1&delete=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=$1&status=$2&id=$3 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=$1&tab2=$2&tab2=$3 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=$1&tab2=$2&tab2=$3 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)/(\/|)$  index.php?tab1=$1&tab2=$2 [QSA]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/([^\/]+)(\/|)$  index.php?tab1=$1&tab2=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^users/([^\/]+)/(\/|)$  index.php?tab1=users&user=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^users/([^\/]+)(\/|)$  index.php?tab1=users&user=$2 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/(\/|)$  index.php?tab1=$1 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)(\/|)$  index.php?tab1=$1 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/m-([^\/]+)/id-([^\/]+)/(\/|)$  index.php?tab1=$1&m=$2&id=$3 [QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^([^\/]+)/m-([^\/]+)/id-([^\/]+)(\/|)$  index.php?tab1=$1&m=$2&id=$3 [QSA]

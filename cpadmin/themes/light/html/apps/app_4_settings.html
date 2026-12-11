@@ -1,0 +1,247 @@
+<!-- BEGIN APP SETTINGS TYPE 4 --> 
+	<div class="row row-inline-block small-spacing">
+      <div class="col-xs-12">
+		<div class="box-content">
+            <div class="form-body">
+				<div class="mt-step-desc">
+					<h3 class="font-dark bold uppercase">Drag & Move</h3>
+						<div class="caption-desc">
+							Please <span class="text-danger">Drag & Move</span> user picture to set its position on app background image and <span class="text-danger">Stretch</span> user picture for width.
+						</div>
+				</div>
+			</div>
+		</div>
+			<div class="box-content" id="AddAppSettings">
+				<div class="image-area">
+						<div class="image-canvas m-t-20">
+							<div id="box_avance_edit">
+								<div class="box-text-edit">
+									<img class="img-fond" id="img-fond-prepare" src="{$currentAppBG}"/>
+									<div class="box_selects" id="box_user" style="width:{$uImgWidth}px; left:{$uImgLeft}px; top:{$uImgTop}px; height:{$uImgWidth}px;" data-type="{$currentAppType}">
+										<div class="User">User</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects" id="box_userFriend" style="width:{$fImgWidth}px; left:{$fImgLeft}px; top:{$fImgTop}px; height:{$fImgWidth}px;" data-type="{$currentAppType}">
+										<div class="Friend">Friend</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="calc_box" id="calc_box1" style="left:{$CBoxLeft}px;top:{$CBoxTop}px;{$contentbox1_show}" data-type="{$currentAppType}">
+										<div class="User">Text 1</div>
+										<div class="calc_txt" style="font-size:{$CBoxSize};color:#{$CBoxColor}">9%</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="calc_box hidder" id="calc_box2" style="left:{$CBox2Left}px;top:{$CBox2Top}px;{$contentbox2_show}" data-type="{$currentAppType}">
+										<div class="Friend">Text 2</div>
+										<div class="calc_txt" style="font-size:{$CBox2Size};color:#{$CBox2Color}">11%</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box1" style="left:{$nameBoxLeft}px; top:{$nameBoxTop}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="User">U</div>
+										<div class="name_txt" style="font-size:{$nameBoxSize};color:#{$nameBoxColor}">UserName</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box" id="name_box2" style="left:{$nameBox2Left}px; top:{$nameBox2Top}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend">F</div>
+										<div class="name_txt" style="font-size:{$nameBoxSize};color:#{$nameBoxColor}">FriendName</div>
+										<div class="box-resize"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="form-horizontal">
+                        <div class="col-md-6 m-t-30">
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Add More</h4>
+							</div>
+							<div class="form-group m-t-20">
+                                <label class="control-label col-md-4">Select Text Box</label>
+                                <div class="col-md-7">
+									<select name="box_count" id="box_count" class="form-control" data-type="{$currentAppType}">
+										<option value="0"{$box_count_0}>No Box</option>
+										<option value="1"{$box_count_1}>One Box</option>
+										<option value="2"{$box_count_2}>Two Boxes</option>
+									</select>
+                                    <span class="help-block"> Select how many text box for app. </span>
+                                </div>
+                            </div>
+							<div class="form-group" id="box_family"{$content1_show}>
+								<label class="control-label col-md-4">Box Font Family</label>
+								<div class="col-md-7">
+									<select name="boxfontFamily" class="form-control" id="boxfontFamily">
+											{$CBOXFonts}
+									</select>
+									<span class="help-block"> Select font size for box text. </span>
+								</div>
+							</div>
+							<div class="form-group" id="box_size"{$content1_show}>
+                                <label class="control-label col-md-4">Box Font Size</label>
+                                <div class="col-md-7">
+									<div class="input-group">
+										<input type="text" class="form-control" name="boxfontSize" id="boxfontSize" placeholder="24" value="{$CBoxSize}"/>
+										<span class="input-group-addon">px</span>
+									</div>
+                                    <span class="help-block"> Select font size for calculations text. </span>
+                                </div>
+                            </div>
+							<div class="form-group" id="box_color"{$content1_show}>
+                                <label class="control-label col-md-4">Box Font Color</label>
+                                <div class="col-md-7">
+									<div class="input-group">
+										<span class="input-group-addon">#</span>
+										<input type="text" class="form-control jscolor" name="boxFontColor" id="boxFontColor" value="{$CBoxColor}"/>
+									</div>
+                                    <span class="help-block"> Select font color for calculations text. </span>
+                                </div>
+                            </div>
+							<div class="form-group hidder" id="box2_family"{$content2_show}>
+                                <label class="control-label col-md-4">Box 2 Font Family</label>
+                                <div class="col-md-7">
+									<select name="box2fontFamily" class="form-control" id="box2fontFamily">
+											{$CBOX2Fonts}
+									</select>
+                                    <span class="help-block"> Select font size for calculations text. </span>
+                                </div>
+                            </div>
+							<div class="form-group hidder" id="box2_size"{$content2_show}>
+                                <label class="control-label col-md-4">Box2 Font Size</label>
+                                <div class="col-md-7">
+									<div class="input-group">
+										<input type="text" class="form-control" name="box2fontSize" id="box2fontSize" placeholder="24" value="{$CBox2Size}"/>
+										<span class="input-group-addon">px</span>
+									</div>
+                                    <span class="help-block"> Select font size for calculations text. </span>
+                                </div>
+                            </div>
+							<div class="form-group hidder" id="box2_color"{$content2_show}>
+                                <label class="control-label col-md-4">Box2 Font Color</label>
+                                <div class="col-md-7">
+									<div class="input-group">
+										<span class="input-group-addon">#</span>
+										<input type="text" class="form-control jscolor" name="box2FontColor" id="box2FontColor" value="{$CBox2Color}"/>
+									</div>
+                                    <span class="help-block"> Select font color for calculations text. </span>
+                                </div>
+                            </div>
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Name Settings</h4>
+							</div>
+							<div class="form-group">
+                                <label class="control-label col-md-4">Show Username</label>
+                                <div class="col-md-7">
+									<select name="show_name_box" id="show_name_box" data-type="{$currentAppType}" class="form-control">
+										<option value="0"{$show0}>No</option>
+										<option value="1"{$show1}>Yes</option>
+									</select>
+                                    <span class="help-block"> Select Yes to show username on app result image. </span>
+                                </div>
+                            </div>
+							<div id="name_box_settings"{$box_show1}>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Format</label>
+									<div class="col-md-7">
+										<select name="nameType" class="form-control" id="nameType">
+												<option value="0"{$ntype0}>Fullname</option>
+												<option value="1"{$ntype1}>Firstname</option>
+												<option value="2"{$ntype2}>Lastname</option>
+										</select>
+										<span class="help-block"> Select name format. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Family</label>
+									<div class="col-md-7">
+										<select name="namefontFamily" class="form-control" id="namefontFamily">
+											{$NBOXFonts}
+										</select>
+										<span class="help-block"> Select font size for name text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Size</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<input type="text" class="form-control" name="namefontSize" id="namefontSize" placeholder="16" value="{$nameBoxSize}"/>
+											<span class="input-group-addon">px</span>
+										</div>
+										<span class="help-block"> Select font size for username text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Color</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<span class="input-group-addon">#</span>
+											<input type="text" class="form-control jscolor" name="nameFontColor" id="nameFontColor" value="{$nameBoxColor}"/>
+										</div>
+										<span class="help-block"> Select font color for username text. </span>
+									</div>
+								</div>
+							</div>
+					    </div>
+                        <div class="col-md-6 m-t-30" id="box_content"{$show_content_box}>
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Calculcation Settings</h4>
+							</div>
+							<div class="form-group m-t-20">
+                                <label class="control-label col-md-4">Calculation Starting</label>
+                                <div class="col-md-7">
+									<input type="number" class="form-control" value="{$CSTART}" name="cstart" id="cstart"/>
+                                    <span class="help-block"> Enter the number for calculation starting value. </span>
+                                </div>
+                            </div>
+							<div class="form-group">
+                                <label class="control-label col-md-4">Calculation Ending</label>
+                                <div class="col-md-7">
+									<input type="number" class="form-control" value="{$CEND}" name="cend" id="cend"/>
+                                    <span class="help-block"> Enter the number for calculation ending value. </span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-md-4">Calculation Type</label>
+								<div class="col-md-7">
+								<div class="radio success">
+									<input type="radio" name="calc_type" value="1" id="publish" {$caltype1}>
+									<label for="publish">% (In Percent)</label>
+								</div>
+								<div class="radio danger">
+									<input type="radio" name="calc_type" value="0" id="draft" {$caltype0}>
+									<label for="draft">None</label>
+								</div>
+                                    <span class="help-block"> Select calculation type to show number with it. </span>
+								</div>
+                            </div>
+					    </div>
+					</div>
+			<div id="result"></div>
+            <div class="form-actions">
+                 <div class="row">
+                     <div class="col-md-6">
+						<div class="row">
+							<div class="col-md-9">
+								<input type="hidden" name="app_id" id="app_id" value="{$currentAppID}">
+								<input type="hidden" name="app_type" id="app_type" value="{$currentAppType}">
+								<input type="hidden" id="u_pos_left" name="u_pos_left" />
+								<input type="hidden" id="u_pos_top" name="u_pos_top" />
+								<input type="hidden" id="u_img_width" name="u_img_width" />
+								<input type="hidden" id="f_pos_left" name="f_pos_left" />
+								<input type="hidden" id="f_pos_top" name="f_pos_top" />
+								<input type="hidden" id="f_img_width" name="f_img_width" />
+								<input type="hidden" id="cbox1_pos_left" name="cbox1_pos_left" />
+								<input type="hidden" id="cbox1_pos_top" name="cbox1_pos_top" />
+								<input type="hidden" id="cbox2_pos_left" name="cbox2_pos_left" />
+								<input type="hidden" id="cbox2_pos_top" name="cbox2_pos_top" />
+								<input type="hidden" id="nbox1_pos_top" name="nbox1_pos_top" />
+								<input type="hidden" id="nbox1_pos_left" name="nbox1_pos_left" />
+								<input type="hidden" id="nbox2_pos_top" name="nbox2_pos_top" />
+								<input type="hidden" id="nbox2_pos_left" name="nbox2_pos_left" />
+                                <button type="button" id="add_app_settings" name="add_app" class="btn btn-primary waves-effect waves-light">{$lng->save_settings}</button>
+                             </div>
+                         </div>
+                     </div>
+                    <div class="col-md-6"> </div>
+              </div>
+          </div>
+        </div>
+    </div>
+</div>

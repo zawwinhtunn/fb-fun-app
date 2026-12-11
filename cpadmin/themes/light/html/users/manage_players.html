@@ -1,0 +1,23 @@
+<!-- BEGIN MANAGE APPS--> 
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+		  <table class="table">
+				<thead>
+					<tr>
+						<th> {$lng->id} # </th>
+						<th> {$lng->name} </th>
+						<th> {$lng->fbid} </th>
+						<th> {$lng->app} </th>
+						<th> {$lng->created} </th>
+					</tr>
+				</thead>
+				<tbody id="players">
+					{$app_players}
+					{$app_players_more}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</div>

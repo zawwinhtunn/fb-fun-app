@@ -1,0 +1,44 @@
+<body class="{$content_class}">
+<div class="main-menu">
+	<header class="header">
+		<a href="{$dashboard_url}" class="logo"><img src="{$url}/{$theme_url}/assets/images/pf-logo.png"/> <span>PHPFunApps</span></a>
+		<button type="button" class="button-close fa fa-times js__menu_close"></button>
+	</header>
+    <div class="content">
+		{$sidebar}
+	</div>
+	<!-- /.content -->
+</div>
+<div class="fixed-navbar">
+	<div class="pull-left">
+		<button type="button" class="menu-mobile-button glyphicon glyphicon-menu-hamburger js__menu_mobile"></button>
+		<h1 class="page-title">{$page_heading}</h1>
+		<!-- /.page-title -->
+	</div>
+	<!-- /.pull-left -->
+	<div class="pull-right">
+	 {$header}
+	</div>
+	<!-- /.pull-right -->
+</div>
+<!-- /.fixed-navbar -->
+<div id="wrapper">
+	<div class="main-content">
+		<div class="container-content">
+			<div class="row small-spacing">
+				{$updation}
+			</div>
+			<div class="row small-spacing">
+				{$messages}
+			</div>
+				{$inner_content}
+				<!-- BEGIN FOOTER -->
+				{$serverMessages}
+		</div>
+		<footer class="footer">
+			<ul class="list-inline">
+				<li>{$year} &copy; {$footer} {$version}</li>
+			</ul>
+		</footer>
+	</div>
+</div>

@@ -1,0 +1,134 @@
+<!-- BEGIN APP SETTINGS TYPE 11 -->
+	<div class="row row-inline-block small-spacing">
+      <div class="col-xs-12">
+		<div class="box-content">
+            <div class="form-body">
+				<div class="mt-step-desc">
+					<h3 class="font-dark bold uppercase">Drag & Move</h3>
+						<div class="caption-desc">
+							Please <span class="text-danger">Drag & Move</span> user picture to set its position on app background image and <span class="text-danger">Stretch</span> user picture for width.
+						</div>
+				</div>
+			</div>
+		</div>
+			<div class="box-content" id="AddAppSettings">
+				<div class="image-area">
+						<div class="image-canvas m-t-20">
+							<div id="box_avance_edit">
+								<div class="box-text-edit">
+									<img class="img-fond" id="img-fond-prepare" src="{$currentAppBG}"/>
+									<div class="box_selects rotate_img" id="box_user" style="width:{$uImgWidth}px; left:{$uImgLeft}px; top:{$uImgTop}px; height:{$uImgWidth}px;transform: rotate({$uRotate}deg);" data-type="{$currentAppType}">
+										<div class="User">User</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="box_selects rotate_img" id="box_userFriend" style="width:{$fImgWidth}px; left:{$fImgLeft}px; top:{$fImgTop}px; height:{$fImgWidth}px;transform: rotate({$fRotate}deg)" data-type="{$currentAppType}">
+										<div class="Friend">Friend</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box rotate_txt" id="name_box1" style="left:{$nameBoxLeft}px; top:{$nameBoxTop}px; color:#{$nameBoxColor}; font-size:{$nameBoxSize}px; transform: rotate({$uNRotate}deg); {$namebox_show1}" data-type="{$currentAppType}">
+										<div class="User">U</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">UserName</div>
+										<div class="box-resize"></div>
+									</div>
+									<div class="name_box rotate_txt" id="name_box2" style="left:{$nameBox2Left}px; top:{$nameBox2Top}px;transform: rotate({$fNRotate}deg); color:#{$nameBoxColor}; font-size:{$nameBoxSize}px;{$namebox_show1}" data-type="{$currentAppType}">
+										<div class="Friend">F</div>
+										<div class="name_txt" style="color:#{$nameBoxColor};">FriendName</div>
+										<div class="box-resize"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="form-horizontal">
+                        <div class="col-md-6 m-t-30">
+							<div class="mt-step-desc">
+								<h4 class="text-primary margin-top-0">Add More</h4>
+							</div>
+							<div class="form-group">
+                                <label class="control-label col-md-4">Show Username</label>
+                                <div class="col-md-7">
+									<select name="show_name_box" id="show_name_box" data-type="{$currentAppType}" class="form-control">
+										<option value="0"{$show0}>No</option>
+										<option value="1"{$show1}>Yes</option>
+									</select>
+                                    <span class="help-block"> Select Yes to show username on app result image. </span>
+                                </div>
+                            </div>
+							<div id="name_box_settings"{$box_show1}>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Format</label>
+									<div class="col-md-7">
+										<select name="nameType" class="form-control" id="nameType">
+												<option value="0"{$ntype0}>Fullname</option>
+												<option value="1"{$ntype1}>Firstname</option>
+												<option value="2"{$ntype2}>Lastname</option>
+										</select>
+										<span class="help-block"> Select name format. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Family</label>
+									<div class="col-md-7">
+										<select name="namefontFamily" class="form-control" id="namefontFamily">
+											{$NBOXFonts}
+										</select>
+										<span class="help-block"> Select font size for name text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Size</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<input type="text" class="form-control" name="namefontSize" id="namefontSize" placeholder="16" value="{$nameBoxSize}"/>
+											<span class="input-group-addon">px</span>
+										</div>
+										<span class="help-block"> Select font size for username text. </span>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="control-label col-md-4">Name Font Color</label>
+									<div class="col-md-7">
+										<div class="input-group">
+											<span class="input-group-addon">#</span>
+											<input type="text" class="form-control jscolor" name="nameFontColor" id="nameFontColor" value="{$nameBoxColor}"/>
+										</div>
+										<span class="help-block"> Select font color for username text. </span>
+									</div>
+								</div>
+							</div>
+					    </div>
+					</div>
+			<div id="result"></div>
+            <div class="form-actions">
+                 <div class="row">
+                     <div class="col-md-6">
+						<div class="row">
+							<div class="col-md-9">
+								<input type="hidden" name="app_id" id="app_id" value="{$currentAppID}">
+								<input type="hidden" name="app_type" id="app_type" value="{$currentAppType}">
+								<input type="hidden" id="u_pos_left" name="u_pos_left" />
+								<input type="hidden" id="u_pos_top" name="u_pos_top" />
+								<input type="hidden" id="u_img_width" name="u_img_width" />
+								<input type="hidden" id="u_img_rotate" name="u_img_rotate" />
+								<input type="hidden" id="f_pos_left" name="f_pos_left" />
+								<input type="hidden" id="f_pos_top" name="f_pos_top" />
+								<input type="hidden" id="f_img_width" name="f_img_width" />
+								<input type="hidden" id="f_img_rotate" name="f_img_rotate" />
+								<input type="hidden" id="nbox1_pos_top" name="nbox1_pos_top" />
+								<input type="hidden" id="nbox1_pos_left" name="nbox1_pos_left" />
+								<input type="hidden" id="nbox1_pos_rotate" name="nbox1_pos_rotate" />
+								<input type="hidden" id="nbox2_pos_top" name="nbox2_pos_top" />
+								<input type="hidden" id="nbox2_pos_left" name="nbox2_pos_left" />
+								<input type="hidden" id="nbox2_pos_rotate" name="nbox2_pos_rotate" />
+                                <button type="button" id="add_app_settings" name="add_app" class="btn btn-primary waves-effect waves-light">{$lng->save_settings}</button>
+                             </div>
+                         </div>
+                     </div>
+                    <div class="col-md-6"> </div>
+              </div>
+          </div>
+        </div>
+    </div>
+    </div>
+	
+	 

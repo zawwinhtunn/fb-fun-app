@@ -1,0 +1,97 @@
+<div class="row row-inline-block small-spacing">
+	{$message}
+	<div class="col-xs-12">
+		<div class="box-content">
+			 <form action="#" class="form-horizontal" data-toggle="validator" method="POST" enctype="multipart/form-data">
+                <div class="form-body">
+                    <div class="row">
+                        <div class="col-md-8">
+							<div class="padding-left-20 padding-right-20 padding-bottom-20">
+                            <div class="form-group">
+                                <label class="control-label">{$lng->title} 
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="title" required class="form-control" value="{$currentTitle}">
+                                    <span class="help-block"> {$lng->admin_sub_title} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->admin_ttl_url}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="site_url" required class="form-control" value="{$currentUrl}">
+                                    <span class="help-block"> {$lng->admin_sub_site_url} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->admin_logo}
+								</label>
+                                    <input type="file" name="logo_url">
+                                    <input type="hidden" name="logo_img" value="{$currentLogo}">
+                                    <span class="help-block"> {$lng->admin_sub_logo} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->admin_support_email}
+									<span class="required"> * </span>
+								</label>
+                                    <input type="text" name="support_email" required class="form-control" value="{$supportEmail}">
+                                    <span class="help-block"> {$lng->admin_sub_support_email} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->admin_perpage}
+									<span class="required"> * </span>
+								</label>
+                                    <select name="perpage" required class="form-control">
+										<option value="10" {$current10}>10</option>
+										<option value="20" {$current20}>20</option>
+										<option value="30" {$current30}>30</option>
+										<option value="40" {$current40}>40</option>
+										<option value="50" {$current50}>50</option> 
+									</select>
+                                    <span class="help-block"> {$lng->admin_sub_perpage} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->admin_tracking}</label>
+                                    <textarea name="tracking_code" class="form-control">{$tracking_code}</textarea>
+                                    <span class="help-block"> {$lng->admin_sub_tracking} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->seo_desc}</label>
+                                    <textarea name="seo_desc" class="form-control">{$seo_desc}</textarea>
+                                    <span class="help-block"> {$lng->sub_seo_desc} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->seo_keywords}</label>
+                                    <textarea name="seo_keys" class="form-control">{$seo_keys}</textarea>
+                                    <span class="help-block"> {$lng->sub_seo_keywords} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->header_code}</label>
+                                    <textarea name="head_code" class="form-control">{$header_code}</textarea>
+                                    <span class="help-block"> {$lng->sub_header_code} </span>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label">{$lng->footer_code}</label>
+                                    <textarea name="foot_code" class="form-control">{$footer_code}</textarea>
+                                    <span class="help-block"> {$lng->sub_footer_code} </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <div class="form-actions">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <button type="submit" name="save_settings" class="btn btn-primary waves-effect waves-light">{$lng->save_changes}</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6"> </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    </div>
+	
+	 
